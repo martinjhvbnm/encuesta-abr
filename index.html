@@ -56,7 +56,7 @@ ul.look{margin:6px 0 12px;padding-left:20px}
     </div>
     <p>Fíjese en la experiencia completa, como si lo estuviera viendo en casa:</p>
     <ul class="look"><li>qué tan nítida se ve la imagen,</li><li>si el video se congela o se detiene,</li><li>si la calidad cambia de golpe mientras se reproduce.</li></ul>
-    <p class="note">No hay respuestas correctas ni incorrectas. Duración aproximada: 8 minutos. Use una computadora o laptop, con el navegador en pantalla completa.</p>
+    <p class="note">No hay respuestas correctas ni incorrectas. Duración aproximada: 5 minutos. Use una computadora o laptop, con el navegador en pantalla completa.</p>
   </div>
   <div class="card">
     <h2>Consentimiento</h2>
@@ -318,9 +318,7 @@ function iniciarExp(n) {
   ver("s-exp"); estado();
 }
 function minimo() {
-  const vids = [...document.querySelectorAll(".tile video")];
-  const d = Math.max(0, ...vids.map(v => isFinite(v.duration) ? v.duration : 0));
-  return Math.max(C.minSegundos || 0, Math.ceil(d));
+  return C.minSegundos || 0;
 }
 function estado() {
   if (!E) return;

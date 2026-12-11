@@ -6,7 +6,7 @@
      que NO se publica junto con la encuesta. */
 window.ENCUESTA = {
   endpoint: "https://script.google.com/macros/s/AKfycby64-iuP16vvagRxYIAqhGAgbS7PZBfOGd3TpGOy-UCqY8aBfNuecLn-7F0eSCfHm3o/exec",
-  minSegundos: 60,          // tiempo mínimo de observación antes de poder continuar
+  minSegundos: 30,          // tiempo mínimo de observación antes de poder continuar
   experimentos: [
     { id: "almacenado", titulo: "Parte 1 de 2",
       clips: ["v01", "v02", "v03", "v04", "v05"] },
