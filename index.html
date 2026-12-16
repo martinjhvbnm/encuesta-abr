@@ -4,16 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Encuesta de calidad de video</title>
-<meta name="claude:search" content="Encuesta web de calidad de video percibida. La persona ve cinco videos en un mosaico que se repiten en bucle y califica cada uno con una a cinco estrellas, en dos partes. Estilo de sala de pruebas neutra en gris, con estrellas grandes bajo cada video. Similar a una prueba subjetiva MOS o a un formulario de evaluación de calidad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, calma de laboratorio: nada distrae de los videos
-   IDEA la sala de visualización de una prueba subjetiva (fondo gris neutro, fichas numeradas)
-   PICTURE el mosaico de cinco videos, que es la propia herramienta
-   COLOUR gris neutro de sala, tinta clara, un ámbar para las estrellas, un azul sobrio para acciones
-   TYPE Inter en todo
-   LAYOUT una columna para textos; mosaico 3+2 con panel de estado en la sexta celda; se apila en móvil */
+/* Paleta neutra de sala de pruebas: fondo gris, estrellas en ámbar y acciones en azul */
 :root{color-scheme:light dark;--bg:light-dark(#f2f2f0,#202124);--card:light-dark(#ffffff,#2a2b2f);--ink:light-dark(#1b1c1e,#ececea);--mute:light-dark(#5f6166,#a7a9ad);--line:light-dark(#d9d9d6,#3a3b40);--act:#2456c9;--star:#f2a516;--room:#3d3e41}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
